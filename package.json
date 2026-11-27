@@ -1,0 +1,14 @@
+{
+  "name": "fielddesk",
+  "private": true,
+  "workspaces": ["apps/server", "apps/client"],
+  "scripts": {
+    "dev:server": "npm run dev -w apps/server",
+    "dev:client": "npm run dev -w apps/client",
+    "build": "npm run build -w apps/server && npm run build -w apps/client",
+    "typecheck": "npm run typecheck -w apps/server && npm run typecheck -w apps/client",
+    "test": "npm run test -w apps/server && npm run test -w apps/client",
+    "seed": "npm run seed -w apps/server"
+  },
+  "engines": { "node": ">=20.19.0" }
+}
